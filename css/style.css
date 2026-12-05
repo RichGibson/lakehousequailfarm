@@ -570,3 +570,5 @@ article.post-content figure.post-photo figcaption{
 .post-media.photo{ padding:0; background:var(--cream-dark); }
 .post-media.photo img{ width:100%; height:100%; object-fit:cover; display:block; }
 article.post-content figure.post-photo.narrow{ max-width:420px; margin-left:auto; margin-right:auto; }
+.product-media.photo{ padding:0; height:220px; background:var(--cream-dark); overflow:hidden; }
+.product-media.photo img{ width:100%; height:100%; object-fit:cover; display:block; }
